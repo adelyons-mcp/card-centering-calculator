@@ -1,0 +1,13 @@
+{
+  "name": "card-centering-calculator",
+  "version": "1.0.0",
+  "description": "Trading card centering vs PSA, BGS, CGC, SGC and TAG limits: what grade 58/42 allows, with sources. Free, no sign-in. By Adelyons (Card Grade Binder).",
+  "mcpServers": {
+    "cardcentering": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/cardcentering/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
